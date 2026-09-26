@@ -120,6 +120,32 @@ const projects = [
     github:
       'https://github.com/pavanshanthappaiah/MultiMedia-Recommender',
   },
+
+  {
+    number: '06',
+    title: 'Acadova — Academic & Daily Student Companion',
+    subtitle: 'Student timetable, attendance, routines, projects, and LeetCode tracking',
+    description: [
+      'A focused academic and daily routine companion built for engineering students: today’s classes from a custom college timetable, attendance logging, personal routines, and a Projects workspace where milestones, logged hours, and progress are managed from real records.',
+      'Every number Acadova shows comes from the signed-in student’s own records — no demo account, no seeded sample semester, no fabricated percentage. Behind the scenes, a Node.js/Express API with MongoDB stores and derives everything, JWT (Bearer) secures every route, and web push (VAPID) plus SMTP email deliver reminders.',
+      'The client is a React + Vite + Tailwind CSS SPA using React Router and charts, with LeetCode sync and a productivity radar. The entire product is designed to be calm and focused: dark near-white paper, a single restrained deep-teal accent, serif display headings, and motion that is short, settles, and is fully disabled under prefers-reduced-motion.',
+    ],
+    category: 'Student / Productivity',
+    technologies: [
+      'React',
+      'Vite',
+      'Tailwind CSS',
+      'Node.js',
+      'Express',
+      'MongoDB',
+      'JWT',
+      'Web Push',
+      'SMTP',
+      'LeetCode Sync',
+    ],
+    github:
+      'https://github.com/pavanshanthappaiah/Acadova',
+  },
 ]
 
 function Projects() {
