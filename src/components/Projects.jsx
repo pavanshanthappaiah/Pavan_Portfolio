@@ -145,6 +145,8 @@ const projects = [
     ],
     github:
       'https://github.com/pavanshanthappaiah/Acadova',
+    live:
+      'https://acadovaa.vercel.app/',
   },
 ]
 
