@@ -80,7 +80,7 @@ function Resume() {
               {/* Download Resume */}
               <a
                 href={resume}
-                download="Pavan_S_CV.pdf"
+                download="PavanS_CV.pdf"
                 className="
                   inline-flex
                   items-center
