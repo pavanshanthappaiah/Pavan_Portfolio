@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import Reveal from './motion/Reveal'
 import { MOTION } from '../lib/motion'
+import Icon from './Icon'
 
 /*
   Form delivery: FormSubmit AJAX endpoint (no backend needed on Vercel).
@@ -194,16 +195,8 @@ function Contact() {
 
                 </div>
 
-                <span
-                  className="
-                    text-[#98A2B3]
-                    transition-all
-                    duration-300
-                    group-hover:translate-x-1
-                    group-hover:text-[#356AE6]
-                  "
-                >
-                  ↗
+                <span className="text-[#98A2B3] transition-colors duration-300 group-hover:text-[#356AE6]">
+                  <Icon name="external" />
                 </span>
 
               </a>
@@ -267,16 +260,8 @@ function Contact() {
 
                 </div>
 
-                <span
-                  className="
-                    text-[#98A2B3]
-                    transition-all
-                    duration-300
-                    group-hover:translate-x-1
-                    group-hover:text-[#356AE6]
-                  "
-                >
-                  ↗
+                <span className="text-[#98A2B3] transition-colors duration-300 group-hover:text-[#356AE6]">
+                  <Icon name="external" />
                 </span>
 
               </a>
@@ -340,16 +325,8 @@ function Contact() {
 
                 </div>
 
-                <span
-                  className="
-                    text-[#98A2B3]
-                    transition-all
-                    duration-300
-                    group-hover:translate-x-1
-                    group-hover:text-[#356AE6]
-                  "
-                >
-                  ↗
+                <span className="text-[#98A2B3] transition-colors duration-300 group-hover:text-[#356AE6]">
+                  <Icon name="external" />
                 </span>
 
               </a>
@@ -411,16 +388,8 @@ function Contact() {
 
                 </div>
 
-                <span
-                  className="
-                    text-[#98A2B3]
-                    transition-all
-                    duration-300
-                    group-hover:translate-x-1
-                    group-hover:text-[#356AE6]
-                  "
-                >
-                  ↗
+                <span className="text-[#98A2B3] transition-colors duration-300 group-hover:text-[#356AE6]">
+                  <Icon name="mail" />
                 </span>
 
               </a>
@@ -482,16 +451,8 @@ function Contact() {
 
                 </div>
 
-                <span
-                  className="
-                    text-[#98A2B3]
-                    transition-all
-                    duration-300
-                    group-hover:translate-x-1
-                    group-hover:text-[#356AE6]
-                  "
-                >
-                  ↗
+                <span className="text-[#98A2B3] transition-colors duration-300 group-hover:text-[#356AE6]">
+                  <Icon name="phone" />
                 </span>
 
               </a>
@@ -711,15 +672,7 @@ function Contact() {
               >
                 {status === 'sending' ? 'Sending…' : 'Send Message'}
 
-                <span
-                  className="
-                    transition-transform
-                    duration-300
-                    group-hover:translate-x-1
-                  "
-                >
-                  →
-                </span>
+                <Icon className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" name="send" />
 
               </button>
 

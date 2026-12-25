@@ -1,6 +1,7 @@
 import resume from "../assets/Pavan_S_CV.pdf"
 import Reveal from './motion/Reveal'
 import { MOTION } from '../lib/motion'
+import Icon from './Icon'
 
 function Resume() {
   return (
@@ -74,7 +75,7 @@ function Resume() {
                 "
               >
                 View Resume
-                <span>↗</span>
+                <Icon name="eye" />
               </a>
 
               {/* Download Resume */}
@@ -102,7 +103,7 @@ function Resume() {
                 "
               >
                 Download Resume
-                <span>↓</span>
+                <Icon name="download" />
               </a>
 
             </Reveal>

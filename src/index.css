@@ -593,7 +593,7 @@ nav .desktop-nav a[aria-current='page']::after {
   transition: color 240ms ease;
 }
 
-.project-card__action span {
+.project-card__action svg {
   transition: transform 240ms var(--ease-out-soft);
 }
 
@@ -602,7 +602,7 @@ nav .desktop-nav a[aria-current='page']::after {
   color: var(--coral);
 }
 
-.project-card__action:hover span {
+.project-card__action:hover svg {
   transform: translate3d(2px, -2px, 0);
 }
 
@@ -656,8 +656,11 @@ nav .desktop-nav a[aria-current='page']::after {
   transition: color 240ms ease;
 }
 
-.coding-card__arrow {
-  font-size: 0.9375rem;
+.coding-card__external-icon {
+  display: inline-flex;
+  height: 1rem;
+  width: 1rem;
+  flex: none;
   color: var(--faint);
   transition:
     transform 240ms var(--ease-out-soft),
@@ -676,8 +679,8 @@ nav .desktop-nav a[aria-current='page']::after {
   color: var(--coral);
 }
 
-.coding-card:hover .coding-card__arrow,
-.coding-card:focus-visible .coding-card__arrow {
+.coding-card:hover .coding-card__external-icon,
+.coding-card:focus-visible .coding-card__external-icon {
   color: var(--coral);
   transform: translate3d(3px, -3px, 0);
 }
@@ -1010,9 +1013,9 @@ footer div {
   .project-card:hover,
   .coding-card:hover,
   .project-card:hover .project-card__icon,
-  .coding-card:hover .coding-card__arrow,
+  .coding-card:hover .coding-card__external-icon,
   .coding-card:hover .coding-card__icon,
-  .project-card__action:hover span,
+  .project-card__action:hover svg,
   .skill-pill,
   .skill-row:hover .skill-pill,
   .skill-row .skill-pill:hover {

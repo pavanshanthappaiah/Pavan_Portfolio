@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import pavanImage from '../assets/pavan.png'
 import { hasFinePointer, prefersReducedMotion } from '../lib/motion'
+import Icon from './Icon'
 
 /* Very small cursor-driven depth on the hero portrait (desktop pointers only). */
 const DEPTH_LIMIT = 7
@@ -128,7 +129,7 @@ function Hero() {
               "
             >
               View My Work
-              <span>↓</span>
+              <Icon name="briefcase" />
             </a>
 
             <a
@@ -155,7 +156,7 @@ function Hero() {
               "
             >
               Contact Me
-              <span>↗</span>
+              <Icon name="mail" />
             </a>
 
           </div>

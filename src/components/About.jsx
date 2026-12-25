@@ -1,5 +1,6 @@
 import Reveal from './motion/Reveal'
 import { MOTION } from '../lib/motion'
+import Icon from './Icon'
 
 function About() {
   return (
@@ -82,7 +83,7 @@ function About() {
                 "
               >
                 Connect with me on LinkedIn
-                <span className="text-base">↗</span>
+                <Icon name="linkedin" />
               </a>
             </Reveal>
 
