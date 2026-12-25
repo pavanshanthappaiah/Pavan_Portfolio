@@ -44,7 +44,7 @@ function Experience() {
             as="p"
             delay={MOTION.stagger.loose * 2}
             x={22}
-            className="max-w-md text-sm leading-7 text-[#667085] md:text-right"
+            className="max-w-md text-base leading-8 text-[#667085] md:text-right"
           >
             Practical training and experience applying AI and machine learning
             concepts.
@@ -57,16 +57,16 @@ function Experience() {
           className="border-t border-[#D0D5DD] py-8 md:grid md:grid-cols-[170px_1fr] md:gap-8 md:px-6"
         >
           <div className="mb-5 md:mb-0">
-            <span className="text-sm font-medium text-[#667085]">
+            <span className="text-base font-medium text-[#667085]">
               {experience.period}
             </span>
           </div>
 
           <article>
-            <h3 className="text-xl font-semibold text-[#101828]">
+            <h3 className="text-2xl font-semibold text-[#101828]">
               {experience.role}
             </h3>
-            <p className="mt-1 text-sm font-medium text-[#356AE6]">
+            <p className="mt-1 text-base font-medium text-[#356AE6]">
               {experience.organization}
             </p>
 
@@ -74,11 +74,11 @@ function Experience() {
               {experience.highlights.map((highlight) => (
                 <li
                   key={highlight}
-                  className="flex gap-3 text-sm leading-7 text-[#475467]"
+                  className="flex gap-3 text-base leading-8 text-[#475467]"
                 >
                   <span
                     aria-hidden="true"
-                    className="mt-3 h-1.5 w-1.5 shrink-0 rounded-full bg-[#356AE6]"
+                    className="mt-3.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#356AE6]"
                   />
                   <span>{highlight}</span>
                 </li>
